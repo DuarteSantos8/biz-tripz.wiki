@@ -2,7 +2,7 @@
 
 ### Inhaltsverzeichnis
 
-[Die Idee](wiki/Die-Idee)
+* [Die Idee](wiki/Die-Idee)
 *     Umsetzung
 *     User Stories
 *     Mockup
