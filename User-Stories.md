@@ -17,3 +17,6 @@
 *     Als Benutzer
 *     Möchte ich die Details eines Trips sehen
 *     Um mehr Informationen über die Reise zu erhalten
+
+
+[Zurück zu Hauptseite](Home)
