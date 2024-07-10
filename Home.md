@@ -2,7 +2,7 @@
 
 ### Inhaltsverzeichnis
 
-[Arbitrary Link Text](Die Idee)
+[Die Idee](wiki/Die-Idee)
 *     Umsetzung
 *     User Stories
 *     Mockup
