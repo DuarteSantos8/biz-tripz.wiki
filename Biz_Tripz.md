@@ -1,6 +1,6 @@
-# Die Idee
+# Die Idee # 
 
-## Was wir machen wollten
+## Was wir machen wollten ## 
 
 ### Biz-Tripz sollte eine benutzerfreundliche Plattform sein, auf der Benutzer sich über verschiedene Geschäftsreisen und Aktionen informieren und sich für diese anmelden können. Unsere Hauptziele waren:
 
