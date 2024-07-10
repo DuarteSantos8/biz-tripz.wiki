@@ -9,4 +9,4 @@ Biz-Tripz sollte eine benutzerfreundliche Plattform sein, auf der Benutzer sich 
 *    Übersicht: Übersichtliche Darstellung aller verfügbaren Angebote.
 
 
-[Home](wiki/Home)
+[Zurück zur Hauptseite](wiki/Hauptseite)
