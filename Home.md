@@ -3,6 +3,6 @@
 ### Inhaltsverzeichnis
 
 * [Die Idee](wiki/Die-Idee)
-*     Umsetzung
-*     User Stories
-*     Mockup
+* [Mockup](wiki/Mockup)
+* [User Stories](wiki/User-Stories)
+* [Umsetzung](wiki/Umsetzung)
