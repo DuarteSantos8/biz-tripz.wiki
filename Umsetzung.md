@@ -1,4 +1,4 @@
-Was wir gemacht haben
+## Was wir gemacht haben
 
 Um die Ziele zu erreichen, haben wir folgende Funktionen umgesetzt:
 
