@@ -2,7 +2,7 @@
 
 ### Inhaltsverzeichnis
 
-*     (Idee)[Die_Idee.md]
+*     [[Idee|Die-Idee]]
 *     Umsetzung
 *     User Stories
 *     Mockup
