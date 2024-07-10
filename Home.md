@@ -6,3 +6,4 @@
 * [Mockup](wiki/Mockup)
 * [User Stories](wiki/User-Stories)
 * [Umsetzung](wiki/Umsetzung)
+* [Fazit](wiki/Fazit)
